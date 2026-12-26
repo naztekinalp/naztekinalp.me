@@ -31,11 +31,13 @@ const Hero = () => {
   return (
     <div className={style.hero__container}>
       <h1 className={style.hero__title}>
-        Hey, I’m Naz Tekinalp, a Software QA Engineer.
+        Hey, I’m Naz 👋
       </h1>
 
       <p className={style.hero__subtitle}>
-        Currently I’m working at EPAM Systems as Software QA Engineer
+        QA Lead | Project Manager | AI-Native Quality & Development 🦄
+        <br />
+        Computer Engineer focused on modern quality engineering, test automation, and AI-assisted development. Leading a QA team and pursuing a Master's in Engineering Management.
       </p>
 
       <div className={style.hero__links}>

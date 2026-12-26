@@ -9,7 +9,10 @@ const Home: NextPage = () => {
     <div className={styles.container}>
       <Head>
         <title>Naz Tekinalp</title>
-        <meta name="description" content="Personal website of Naz Tekinalp" />
+        <meta
+          name="description"
+          content="QA Lead & Project Manager | AI-Native Quality & Development. Computer Engineer focused on modern quality engineering and test automation."
+        />
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
